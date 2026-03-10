@@ -28,11 +28,11 @@ Como executar
 
 Clone o repositório
 
-git clone https://github.com/seu-usuario/nome-do-repositorio.git
+git clone https://github.com/RodrigoBeierstdt/ProjetoSteam.git
 
 Entre na pasta do projeto
 
-cd nome-do-repositorio
+cd ProjetoSteam
 
 Instale as dependências (se necessário)
 
